@@ -100,10 +100,11 @@ window.PORTFOLIO = {
         "Synthesized RL literature on action-delay methods and traced benchmark code paths across agents, trainers, environments and signal execution.",
         "Wrote reproducibility notes and documented experiment gaps for delayed-action planning."
       ],
-      result: { kind: "text", big: "Preprint", text: "arXiv:2609.01676, September 2026. Under review at AAAI 2027." },
+      result: { kind: "text", big: "AAAI-27", text: "Accepted to the AAAI-27 main track. Preprint: arXiv:2609.01676, September 2026." },
       skills: ["rl", "sumo", "cityflow", "libsignal", "slurm"],
       links: [
         { label: "Read the paper", url: "https://arxiv.org/abs/2609.01676" },
+        { label: "Project page", url: "https://darl-libsignal.github.io/Sim2SignalWebsite/" },
         { label: "Benchmark code", url: "https://github.com/DaRL-LibSignal/Sim2Signal" }
       ],
       note: "The benchmark design and the paper's results belong to the whole team. My work centered on the action-delay part."
@@ -354,6 +355,7 @@ window.PORTFOLIO = {
       where: "Tempe, AZ",
       when: "May 2026 to Aug 2026",
       points: [
+        "Co-authored Sim2Signal (3rd of 9 authors), accepted to the AAAI-27 main track.",
         "Trained RL agents and ran and validated action-delay experiments on the ASU Sol cluster with SLURM (LibSignal, SUMO, CityFlow).",
         "Synthesized RL literature on action-delay methods and traced benchmark code paths across agents, trainers and environments.",
         "Documented experiment gaps and reproducibility notes for delayed-action planning."

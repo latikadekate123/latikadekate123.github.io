@@ -353,6 +353,9 @@
   .paper-card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; align-self: start; }
   .paper-card h3 { font: 700 1.25rem/1.25 var(--display); margin: 0 0 10px; }
   .paper-card p { margin: 0 0 12px; font-size: .93rem; color: var(--ink-2); }
+  .paper-card p.accepted { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; padding: 5px 12px 5px 10px; border-radius: 999px;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: .85rem; }
+  .paper-card p.accepted::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--accent); }
   .paper-card .authors b { color: var(--ink); font-weight: 600; }
   .gap-diagram { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 24px; }
   .gap-flow { display: grid; grid-template-columns: auto 1fr auto; gap: 16px; align-items: center; margin-bottom: 20px; }
@@ -488,7 +491,7 @@
         <p class="lede">My research looks at why traffic-signal controllers trained in simulation stumble on real roads. My projects span retrieval and LLMs, computer vision, and data pipelines. There's a tiny, playable version of that problem in the research section.</p>
         <dl class="facts">
           <div><dt>3.89</dt><dd>GPA, M.S. at ASU, graduating Dec 2026</dd></div>
-          <div><dt>3rd author</dt><dd>Sim2Signal preprint, under review at AAAI 2027</dd></div>
+          <div><dt>AAAI-27</dt><dd>Sim2Signal accepted to the main track, 3rd of 9 authors</dd></div>
           <div><dt>Winner</dt><dd>NASA Space Apps 2025, Phoenix, with my team</dd></div>
           <div><dt>13</dt><dd>projects across ML, retrieval, vision and data</dd></div>
         </dl>
@@ -576,20 +579,22 @@
       </div>
       <div class="paper">
         <div class="paper-card">
+          <p class="accepted">Accepted to the AAAI-27 main track</p>
           <h3>Sim2Signal: Sim-to-Real Benchmarks for Traffic Signal Control</h3>
           <p class="authors">F. Al Rafi, S. Mukherjee, <b>L. L. Dekate</b>, et al. Nine authors, Arizona State University.</p>
-          <p>arXiv:2609.01676, September 2026. Preprint, under review at AAAI 2027.</p>
+          <p>AAAI Conference on Artificial Intelligence (AAAI-27), main track. Preprint: arXiv:2609.01676, September 2026.</p>
           <p>Done during my research internship at ASU's DaRL Lab with Prof. Hua Wei, May to August 2026.</p>
           <div class="actions">
             <a class="btn primary" href="https://arxiv.org/abs/2609.01676" target="_blank" rel="noopener">Read the paper</a>
+            <a class="btn" href="https://darl-libsignal.github.io/Sim2SignalWebsite/" target="_blank" rel="noopener">Project page</a>
             <button class="btn" type="button" data-open="sim2signal">See it in the graph</button>
           </div>
         </div>
         <div class="gap-diagram">
           <div class="gap-flow">
-            <div class="env">Simulator<small>SUMO, CityFlow</small></div>
+            <div class="env">Simulator<small>CityFlow, low fidelity</small></div>
             <div class="gap-arrow" aria-hidden="true"><span>policy transfer</span></div>
-            <div class="env">Real intersection<small>calibrated networks</small></div>
+            <div class="env">Stand-in for the real world<small>SUMO, 10 calibrated networks</small></div>
           </div>
           <div class="gaps">
             <div class="gap"><strong>Observation</strong><p>The controller sees noisier or different data than in training.</p></div>
