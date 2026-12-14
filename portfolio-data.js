@@ -397,13 +397,19 @@ window.PORTFOLIO = {
   education: [
     {
       school: "Arizona State University",
-      degree: "M.S., Data Science, Analytics and Engineering (Electrical Engineering) - Graduated December 2026",
-      detail: "Final GPA: 3.93 / 4.00."
+      degree: "M.S., Data Science, Analytics and Engineering (Electrical Engineering)",
+      detail: [
+        "January 2025 to December 2026.",
+        "GPA: 3.93 / 4.00."
+          ]
     },
     {
       school: "SIES Graduate School of Technology, Mumbai",
       degree: "B.E., Electronics & Telecommunication Engineering",
-      detail: "GPA 3.71 / 4.00. 2020 to 2024."
+      detail: [
+        "August 2020 to May 2024.",
+        "GPA 3.71 / 4.00."
+        ]
     }
   ],
 
