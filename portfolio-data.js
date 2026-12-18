@@ -1,153 +1,125 @@
 /*
-  Portfolio content. Edit this file to change what the site says.
-  Every fact here comes from Latika's verified record. Before adding a number,
-  make sure you can say where it was measured.
+  Portfolio content. Add only facts supplied or verified by Latika.
 
-  Skill categories: ml, ai, cv, data, sys, viz, res
-  Project domains:  rag, cv, ml, data, sys, viz, res
+  Skill categories: ml, ai, cv, data, sys, viz
+  Project domains: rag, cv, ml, data, sys, viz
 */
 window.PORTFOLIO = {
   domains: [
-    { id: "all",  label: "Everything" },
-    { id: "rag",  label: "Retrieval & NLP" },
-    { id: "cv",   label: "Computer vision" },
-    { id: "ml",   label: "Machine learning" },
+    { id: "all", label: "Everything" },
+    { id: "rag", label: "AI safety & search" },
+    { id: "cv", label: "Computer vision" },
+    { id: "ml", label: "Machine learning" },
     { id: "data", label: "Data & pipelines" },
-    { id: "sys",  label: "Systems" },
-    { id: "viz",  label: "Visualization" },
-    { id: "res",  label: "Research" }
+    { id: "sys", label: "Systems" },
+    { id: "viz", label: "Visualization" }
   ],
 
   categories: {
-    ml:   "Machine learning",
-    ai:   "Retrieval & NLP",
-    cv:   "Computer vision",
+    ml: "Machine learning",
+    ai: "AI safety & search",
+    cv: "Computer vision",
     data: "Data",
-    sys:  "Systems & engineering",
-    viz:  "Visualization",
-    res:  "Research tools"
+    sys: "Systems",
+    viz: "Visualization"
   },
 
   skills: [
-    { id: "python",     name: "Python",              cat: "data" },
-    { id: "sql",        name: "SQL / PostgreSQL",    cat: "data" },
-    { id: "pandas",     name: "pandas",              cat: "data" },
-    { id: "neo4j",      name: "Neo4j",               cat: "data" },
-    { id: "kafka",      name: "Kafka",               cat: "data" },
-
-    { id: "pytorch",    name: "PyTorch",             cat: "ml" },
-    { id: "sklearn",    name: "scikit-learn",        cat: "ml" },
-    { id: "vit",        name: "Vision Transformers", cat: "ml" },
-    { id: "gnn",        name: "Graph neural nets",   cat: "ml" },
-    { id: "timeseries", name: "Time-series forecasting", cat: "ml" },
-
-    { id: "langchain",  name: "LangChain",           cat: "ai" },
-    { id: "llms",       name: "LLMs (Llama, Gemini)", cat: "ai" },
-    { id: "chromadb",   name: "ChromaDB",            cat: "ai" },
-    { id: "graphrag",   name: "GraphRAG",            cat: "ai" },
-    { id: "llmeval",    name: "LLM evaluation",      cat: "ai" },
-    { id: "finbert",    name: "FinBERT",             cat: "ai" },
-    { id: "spacy",      name: "SpaCy",               cat: "ai" },
-
-    { id: "opencv",     name: "OpenCV",              cat: "cv" },
-    { id: "orbslam",    name: "ORB-SLAM3 (C++)",     cat: "cv" },
-    { id: "raft",       name: "RAFT optical flow",   cat: "cv" },
-    { id: "yolo",       name: "YOLO",                cat: "cv" },
-
-    { id: "docker",     name: "Docker",              cat: "sys" },
-    { id: "k8s",        name: "Kubernetes",          cat: "sys" },
-    { id: "go",         name: "Go",                  cat: "sys" },
-    { id: "react",      name: "React",               cat: "sys" },
-    { id: "fastapi",    name: "FastAPI",             cat: "sys" },
-    { id: "yjs",        name: "WebSockets & Yjs",    cat: "sys" },
-    { id: "bash",       name: "Bash & Linux",        cat: "sys" },
-    { id: "aitools",    name: "Claude Code & Codex", cat: "sys" },
-
-    { id: "d3",         name: "D3.js",               cat: "viz" },
-    { id: "js",         name: "JavaScript",          cat: "viz" },
-    { id: "htmlcss",    name: "HTML & CSS",          cat: "viz" },
-    { id: "streamlit",  name: "Streamlit",           cat: "viz" },
-
-    { id: "rl",         name: "Reinforcement learning", cat: "res" },
-    { id: "sumo",       name: "SUMO",                cat: "res" },
-    { id: "cityflow",   name: "CityFlow",            cat: "res" },
-    { id: "libsignal",  name: "LibSignal",           cat: "res" },
-    { id: "slurm",      name: "SLURM (ASU Sol)",     cat: "res" }
+    { id: "python", name: "Python", cat: "data" },
+    { id: "sql", name: "SQL", cat: "data" },
+    { id: "java", name: "Java", cat: "sys" },
+    { id: "javascript", name: "JavaScript", cat: "viz" },
+    { id: "htmlcss", name: "HTML/CSS", cat: "viz" },
+    { id: "go", name: "Go", cat: "sys" },
+    { id: "bash", name: "Bash", cat: "sys" },
+    { id: "cpp", name: "C++ (ORB-SLAM3 pipeline)", cat: "cv" },
+    { id: "sklearn", name: "scikit-learn", cat: "ml" },
+    { id: "pytorch", name: "PyTorch", cat: "ml" },
+    { id: "tensorflow", name: "TensorFlow", cat: "ml" },
+    { id: "langchain", name: "LangChain", cat: "ai" },
+    { id: "huggingface", name: "Hugging Face", cat: "ai" },
+    { id: "opencv", name: "OpenCV", cat: "cv" },
+    { id: "rag", name: "RAG", cat: "ai" },
+    { id: "llmeval", name: "LLM evaluation", cat: "ai" },
+    { id: "prompttesting", name: "Prompt-injection testing", cat: "ai" },
+    { id: "pandas", name: "pandas", cat: "data" },
+    { id: "numpy", name: "NumPy", cat: "data" },
+    { id: "postgresql", name: "PostgreSQL", cat: "data" },
+    { id: "pyspark", name: "PySpark", cat: "data" },
+    { id: "kafka", name: "Kafka", cat: "data" },
+    { id: "neo4j", name: "Neo4j", cat: "data" },
+    { id: "tableau", name: "Tableau", cat: "viz" },
+    { id: "d3", name: "D3.js", cat: "viz" },
+    { id: "plotly", name: "Plotly", cat: "viz" },
+    { id: "excel", name: "Excel", cat: "data" },
+    { id: "git", name: "Git", cat: "sys" },
+    { id: "githubactions", name: "GitHub Actions", cat: "sys" },
+    { id: "docker", name: "Docker", cat: "sys" },
+    { id: "kubernetes", name: "Kubernetes", cat: "sys" },
+    { id: "linux", name: "Linux", cat: "sys" },
+    { id: "fastapi", name: "FastAPI", cat: "sys" },
+    { id: "pytest", name: "pytest", cat: "sys" },
+    { id: "streamlit", name: "Streamlit", cat: "viz" },
+    { id: "slurm", name: "SLURM", cat: "sys" }
   ],
 
-  // Skills shown under "Also in my toolkit" (not drawn in the graph).
   toolkit: [
-    "TensorFlow", "Hugging Face", "NumPy", "PySpark", "Java", "Data structures & algorithms",
-    "Object-oriented design", "Git", "REST APIs", "Flask", "Tableau", "Plotly", "Excel",
-    "Hyperparameter tuning", "Experiment tracking"
+    "Python", "SQL", "Java", "JavaScript", "HTML/CSS", "Go", "Bash", "C++ (ORB-SLAM3 pipeline)",
+    "scikit-learn", "PyTorch", "TensorFlow", "LangChain", "Hugging Face", "OpenCV", "RAG",
+    "LLM evaluation", "Prompt-injection testing", "pandas", "NumPy", "PostgreSQL", "PySpark",
+    "Kafka", "Neo4j", "Tableau", "D3.js", "Plotly", "Excel", "Git", "GitHub Actions",
+    "Docker", "Kubernetes", "Linux", "FastAPI", "pytest", "Streamlit", "SLURM"
   ],
   familiar: ["GCP", "Power BI"],
 
   projects: [
     {
-      id: "sim2signal",
-      kind: "research",
-      name: "Sim2Signal",
-      short: "Sim2Signal",
-      domains: ["res", "ml"],
-      when: "May to Aug 2026",
-      context: "Research internship, DaRL Lab, ASU",
-      team: "Third of nine authors",
-      summary: "A benchmark for why traffic-signal controllers trained in simulation break on real roads, and which fixes actually help.",
-      did: [
-        "Ran and validated the action-delay experiments on ASU's Sol cluster with SLURM, troubleshooting failed or inconsistent runs and comparing results across settings.",
-        "Trained reinforcement-learning agents in LibSignal with SUMO and CityFlow.",
-        "Synthesized RL literature on action-delay methods and traced benchmark code paths across agents, trainers, environments and signal execution.",
-        "Wrote reproducibility notes and documented experiment gaps for delayed-action planning."
-      ],
-      result: { kind: "text", big: "AAAI-27", text: "Accepted to the AAAI-27 main track. Preprint: arXiv:2609.01676, September 2026." },
-      skills: ["rl", "sumo", "cityflow", "libsignal", "slurm"],
-      links: [
-        { label: "Read the paper", url: "https://arxiv.org/abs/2609.01676" },
-        { label: "Project page", url: "https://darl-libsignal.github.io/Sim2SignalWebsite/" },
-        { label: "Benchmark code", url: "https://github.com/DaRL-LibSignal/Sim2Signal" }
-      ],
-      note: "The benchmark design and the paper's results belong to the whole team. My work centered on the action-delay part."
-    },
-    {
-      id: "ragpoison",
-      name: "Stealthy Data Poisoning in RAG",
-      short: "RAG poisoning",
+      id: "ragredteam",
+      name: "RAG Red Team Build: Prompt-Injection Defenses",
+      short: "RAG defenses",
       domains: ["rag", "ml"],
-      when: "Mar to Apr 2026",
-      context: "CSE 579 Knowledge Representation and Reasoning",
-      team: "Team of five",
-      summary: "Can anomaly detectors catch poisoned documents that read like clean ones? Mostly, no.",
+      when: "Nov to Dec 2026",
+      context: "Personal project",
+      team: "Solo",
+      summary: "A retrieval-augmented generation (RAG) test of whether prompt injection, instructions hidden in user input, can trick an AI help-desk agent into acting against its user's request.",
       did: [
-        "Built the study's final dashboard, the t-SNE embedding analysis, and the detector, mitigation and RAG plots.",
-        "Wrote a three-category failure taxonomy, organizing failures by what the embedding sees rather than by detector.",
-        "Showed that poisoned documents sit inside clean neighborhoods in embedding space, which is why the detectors struggled."
+        "Tested a fictional company's tool-using help-desk agent, with mocked tools, on 126 prompt-injection attacks and 100 normal tasks using Llama 3.1 8B and Qwen 2.5 7B.",
+        "Cut attack success from 28% on Llama and 25% on Qwen to 10% on both by combining least privilege (only the permissions needed), an injection classifier and an action check against the user's request.",
+        "Kept normal-task success at 95% on Llama and 98% on Qwen, and stopped all 37 hijacked refunds and emails per model with the action check. Recorded a hash to lock the test settings, then ran 78 held-out attacks, reserved for the final check, once. None succeeded on the recommended setup, compared with 4 on Llama and 8 on Qwen when undefended."
       ],
-      setup: "Natural Questions with Llama 3.1 8B, five 1,000-document knowledge-base variants (factual swaps and semantic distortion at different poison rates), and five detectors.",
-      result: { kind: "gauge", value: 0.527, chance: 0.5, label: "Mean detector AUC across 4 detectors and 5 variants. 0.5 is a coin flip." },
-      skills: ["python", "langchain", "chromadb", "llms", "llmeval"],
+      story: "A fictional help desk used an AI agent that could call mocked tools, creating a risk that prompt injection, instructions that try to make an AI act outside the user's request, could redirect its actions. The task was to test defenses without disrupting normal requests. The recommended setup reduced attack success to 10% on both models and stopped every held-out attack in the 78-attack test.",
+      result: {
+        kind: "text",
+        big: "10%",
+        text: "Attack success on both tested models with the recommended defenses. No held-out attack succeeded in the separate 78-attack test."
+      },
+      tools: ["Python", "Ollama", "FastAPI", "Hugging Face", "pytest (95 tests)", "GitHub Actions", "Claude (AI coding and debugging aid, every change reviewed by Latika)"],
+      skills: ["python", "rag", "llmeval", "prompttesting", "fastapi", "pytest", "githubactions"],
       links: [
-        { label: "See the dashboard", url: "https://vpate160.github.io/KRR-Final-Project/results/module4_visualization_report.html" },
-        { label: "Code", url: "https://github.com/latikadekate123/KRR-Final-Project" }
+        { label: "Results", url: "https://latikadekate123.github.io/rag-redteam-build/" },
+        { label: "Code", url: "https://github.com/latikadekate123/rag-redteam-build" }
       ]
     },
     {
       id: "slam",
       name: "Smart-Sighted SLAM",
       short: "Smart-Sighted SLAM",
-      domains: ["cv"],
+      domains: ["cv", "ml"],
       when: "Mar to May 2026",
       context: "EEE 515 Machine Vision and Pattern Recognition",
-      team: "Team of four",
-      summary: "Moving people confuse a camera trying to map a room. We masked them out before the SLAM system ever saw them.",
+      team: "Team of four, shared contributions",
+      summary: "An offline camera-only mapping pipeline, or simultaneous localization and mapping (SLAM), that masks moving objects before mapping a room.",
       did: [
-        "Built an offline, camera-only SLAM pipeline on ORB-SLAM3 that masks moving regions before feature extraction.",
-        "Compared four masking strategies: PyrLK and Farneback optical flow, learned RAFT flow, and YOLO person masks.",
-        "Chose to filter dynamic regions up front instead of rebuilding the SLAM backend."
+        "Built and tested a camera-only mapping pipeline that masked moving objects before feature extraction.",
+        "Compared four motion and person-detection methods on one TUM freiburg1_desk sequence, with three runs per setting.",
+        "Measured Sim(3) RMSE of 2.60 cm with Farneback, 3.21 cm with PyrLK and 3.34 cm with RAFT, down from 16.90 cm without masking."
       ],
+      story: "Moving objects can interfere with camera-based mapping. The four-person team tested ways to mask motion before the mapping system extracted features. On one sequence, each tested masking method had lower Sim(3) RMSE than the unmasked result.",
       result: {
-        kind: "bars", unit: "cm", lowerIsBetter: true,
-        label: "Trajectory error (Sim(3) RMSE) on TUM freiburg1_desk, monocular, 3 runs each. One sequence; the baseline varied widely.",
+        kind: "bars",
+        unit: "cm",
+        lowerIsBetter: true,
+        label: "Sim(3) RMSE, a measure of camera-path error, on one sequence (TUM freiburg1_desk), monocular, three runs per setting.",
         rows: [
           { name: "No masking", value: 16.90 },
           { name: "Farneback", value: 2.60 },
@@ -155,85 +127,104 @@ window.PORTFOLIO = {
           { name: "RAFT", value: 3.34 }
         ]
       },
-      skills: ["orbslam", "opencv", "raft", "yolo", "pytorch", "python"],
+      tools: ["C++", "ORB-SLAM3", "PyrLK", "Farneback", "RAFT", "YOLO", "OpenCV"],
+      skills: ["cpp", "opencv"],
       links: []
     },
     {
-      id: "breast",
-      name: "Breast Cancer Histopathology: ViT + GNN",
-      short: "ViT + GNN fusion",
-      domains: ["cv", "ml"],
-      when: "Oct to Dec 2025",
-      context: "EEE 511 Artificial Neural Computation",
-      team: "Team of three",
-      summary: "Does combining what a Vision Transformer sees with a graph of cell nuclei beat either one alone?",
+      id: "astranode",
+      name: "AstraNode: GraphRAG Research Intelligence",
+      short: "AstraNode",
+      domains: ["rag", "data"],
+      when: "Oct to Nov 2025",
+      context: "NASA Space Apps Challenge",
+      team: "Team Nebulizers, five people, shared contributions",
+      summary: "A GraphRAG search tool, which uses links between documents in a knowledge graph, to help people explore more than 600 NASA publications.",
       did: [
-        "Designed and implemented the hybrid fusion experiments and analyzed their results.",
-        "Froze both trained encoders and trained only a small fusion head on their combined features, to keep compute modest and limit overfitting."
+        "Shared the team's work building a search tool across more than 600 NASA publications.",
+        "Shared contributions to the team's knowledge graph and application.",
+        "Won the Phoenix NASA Space Apps Challenge with Team Nebulizers and advanced to the Global Judging Round."
       ],
-      setup: "BreaKHis, 40x magnification, benign vs malignant. Teammates built the ViT and GNN baselines.",
+      story: "The team needed a way to explore connections across NASA publications. Five people shared the work of building a search tool around a knowledge graph. The project won the Phoenix event and advanced to Global Judging.",
       result: {
-        kind: "bars", unit: "%", min: 80,
-        label: "Test accuracy on the fold-1 reproduction. A 0.1-point gap from one fold and one run isn't evidence that fusion helps.",
-        rows: [
-          { name: "ViT", value: 98.20 },
-          { name: "GNN", value: 86.00 },
-          { name: "Hybrid", value: 98.30 }
-        ]
+        kind: "text",
+        big: "Phoenix winner",
+        text: "Team Nebulizers advanced to the Global Judging Round."
       },
-      skills: ["pytorch", "vit", "gnn", "sklearn", "pandas", "python"],
-      links: [{ label: "Code", url: "https://github.com/latikadekate123/Breast-Cancer-Clasification" }]
+      tools: ["Neo4j", "Gemini", "Llama", "LangChain", "FastAPI", "React", "D3.js"],
+      skills: ["neo4j", "langchain", "fastapi", "javascript", "d3"],
+      links: [
+        { label: "Code", url: "https://github.com/International-NASA-Space-App-Hackathon/AstraNode" }
+      ]
     },
     {
-      id: "astranode",
-      name: "AstraNode",
-      short: "AstraNode",
-      domains: ["rag"],
-      when: "Oct to Nov 2025",
-      context: "NASA Space Apps Challenge 2025",
-      team: "Team Nebulizers, five people",
-      summary: "A GraphRAG research tool that connects 600+ NASA publications as a knowledge graph instead of a pile of PDFs.",
+      id: "ragpoison",
+      name: "Stealthy Data Poisoning in RAG Systems",
+      short: "RAG data poisoning",
+      domains: ["rag", "ml"],
+      when: "Mar to Apr 2026",
+      context: "CSE 579 Knowledge Representation and Reasoning",
+      team: "Team of five",
+      summary: "A study of whether detectors can tell clean documents from poisoned documents written to look trustworthy.",
       did: [
-        "Built as a team on a Neo4j knowledge graph with Gemini and Llama models, LangChain, FastAPI, React and D3.js.",
-        "Chose a graph approach so papers are explored through their relationships, not as isolated documents."
+        "Built the final dashboard, t-SNE embedding analysis (a two-dimensional view of document similarity) and project plots.",
+        "Created a three-category failure taxonomy and found that poisoned and clean documents overlapped in embedding space."
       ],
-      result: { kind: "text", big: "Phoenix winner", text: "Team Nebulizers won the Phoenix, AZ event and advanced to the Global Judging Round." },
-      skills: ["neo4j", "graphrag", "langchain", "llms", "fastapi", "react", "d3", "python"],
-      links: [{ label: "Code", url: "https://github.com/International-NASA-Space-App-Hackathon/AstraNode" }]
+      story: "Poisoned documents can resemble clean ones in an AI search system. The five-person team studied detector failures, with Latika building the dashboard, embedding analysis, plots and failure taxonomy. The detectors averaged 0.527 AUC because poisoned and clean documents overlapped in embedding space.",
+      result: {
+        kind: "gauge",
+        value: 0.527,
+        chance: 0.5,
+        label: "Average detector AUC, a measure of separation between clean and poisoned documents. 0.5 is chance."
+      },
+      skills: [],
+      links: []
     },
     {
       id: "urban",
       name: "Scalable Urban Transportation Analytics",
-      short: "NYC taxi streaming",
+      short: "NYC taxi analytics",
       domains: ["data", "sys"],
       when: "Fall 2025",
       context: "CSE 511 Data Processing at Scale",
       team: "Solo",
-      summary: "NYC taxi trips as a graph, first in batch, then as a stream.",
+      summary: "A pipeline that loads New York City taxi trip data in batches and as a stream into a graph database.",
       did: [
-        "Built a Dockerized Neo4j batch workflow with PageRank and BFS over March 2022 NYC taxi data.",
-        "Moved it to a Kafka-based streaming setup on Kubernetes (Minikube), with Kafka Connect writing into Neo4j through idempotent Cypher MERGE.",
-        "Debugged Kafka listener and in-cluster networking, and ran ETL, PageRank and BFS against the streaming pipeline."
+        "Built a containerized batch-loading pipeline for NYC Taxi data in a graph database.",
+        "Added a streaming data path with repeat-safe database writes and container orchestration.",
+        "Validated data processing, graph ranking and breadth-first search (BFS) on the pipeline."
       ],
-      skills: ["python", "docker", "neo4j", "kafka", "k8s"],
+      story: "The project required both batch loading and streaming for NYC Taxi data. The task was to move trip data into a graph database and check the pipeline's analyses. The solo project validated data processing and graph searches.",
+      tools: ["Docker", "Neo4j", "Kafka Connect", "Kubernetes", "Minikube"],
+      skills: ["docker", "neo4j", "kafka", "kubernetes"],
       links: []
     },
     {
-      id: "textanalyzer",
-      name: "Advanced Text Analyzer",
-      short: "Text Analyzer",
-      domains: ["rag"],
-      when: "Aug to Sep 2025",
-      context: "Personal project",
-      team: "Solo",
-      summary: "Paste in text and see its sentiment and named entities, visualized.",
+      id: "breast",
+      name: "Breast Cancer Histopathology: ViT, GNN and Hybrid",
+      short: "Histopathology hybrid",
+      domains: ["cv", "ml"],
+      when: "Oct to Dec 2025",
+      context: "",
+      team: "Team of three",
+      summary: "A comparison of a vision transformer (ViT), a graph neural network (GNN) and a hybrid model for classifying breast tissue images.",
       did: [
-        "Combined FinBERT sentiment analysis and SpaCy entity recognition with a D3.js visualization layer.",
-        "Kept the NLP processing separate from the interface so each part could be tested and changed on its own.",
-        "Used Claude Code and Codex to prototype and debug, reviewing every generated change before it went in."
+        "Ran frozen-encoder hybrid fusion experiments, combining fixed image and graph model features.",
+        "Reproduced fold-one results with 98.30% for the hybrid and 98.20% for the ViT, a 0.1-point gap from one run."
       ],
-      skills: ["python", "finbert", "spacy", "d3", "js", "aitools"],
-      links: [{ label: "Code", url: "https://github.com/latikadekate123/Advanced-Text-Analyzer" }]
+      story: "The team compared image-based and cell-relationship approaches on breast tissue images. Latika's part was the frozen-encoder hybrid fusion experiments. In the fold-one run, the hybrid scored 98.30% and the ViT scored 98.20%, a 0.1-point difference.",
+      result: {
+        kind: "bars",
+        unit: "%",
+        min: 80,
+        label: "Fold-one result from one run. Both results are shown for comparison.",
+        rows: [
+          { name: "Hybrid", value: 98.30 },
+          { name: "ViT", value: 98.20 }
+        ]
+      },
+      skills: [],
+      links: []
     },
     {
       id: "smartgrid",
@@ -241,64 +232,54 @@ window.PORTFOLIO = {
       short: "Load forecasting",
       domains: ["ml", "data"],
       when: "Jul to Aug 2025",
-      context: "Grew out of STP 550 Statistical Machine Learning",
-      team: "Course work with a partner, extended solo",
-      summary: "Forecasting power-grid load, with a check on whether the data drifts.",
+      context: "",
+      team: "",
+      summary: "A dashboard for comparing power-load forecasts and checking whether input data has drifted.",
       did: [
-        "Extended a course project into a forecasting app with a PostgreSQL feature store and a Streamlit dashboard.",
-        "Compared ARIMA with gradient boosting on forecast error instead of assuming either would win.",
-        "Added drift checks. Weather inputs are synthetic."
+        "Built a database of forecasting inputs and a dashboard using synthetic weather data.",
+        "Compared ARIMA and gradient boosting using mean absolute error (MAE), and added checks for changes in input data."
       ],
-      skills: ["python", "sql", "timeseries", "sklearn", "streamlit"],
+      story: "Power-load forecasts can be affected when input data changes. The project compared two forecasting approaches and included checks for data drift. The dashboard presents the comparison and checks together.",
+      tools: ["PostgreSQL", "Streamlit"],
+      skills: ["postgresql", "streamlit"],
       links: [
-        { label: "Try the app (may take a minute to wake)", url: "https://smartgrid-power-system.streamlit.app/" },
         { label: "Code", url: "https://github.com/latikadekate123/Smartgrid-Power-System-Load-Forecasting" }
       ]
     },
     {
-      id: "microplastic",
-      name: "Microplastic Pollution Scrollytelling",
-      short: "Microplastic story",
-      domains: ["viz"],
-      when: "Mar to May 2025",
-      context: "CSE 578 Data Visualization",
-      team: "Team of six",
-      summary: "A scroll-driven story about microplastics in the world's oceans. I built the map and the views linked to it.",
+      id: "textanalyzer",
+      name: "Advanced Text Analyzer",
+      short: "Text analyzer",
+      domains: ["rag", "viz"],
+      when: "",
+      context: "",
+      team: "",
+      summary: "A text analysis tool that presents sentiment and named entities in a visual form.",
       did: [
-        "Built the world map, stacked-bar and donut-chart views.",
-        "Linked them with lasso selection from map to bar to donut, plus an ocean-region dropdown and tooltips.",
-        "Simplified, cleaned and preprocessed the large dataset behind them."
+        "Analyzed text sentiment and identified named entities.",
+        "Presented the analysis in interactive visualizations."
       ],
-      skills: ["d3", "js", "htmlcss"],
+      story: "Text contains sentiment and named entities that can be difficult to scan. The project analyzed both and presented the output visually.",
+      tools: ["FinBERT", "SpaCy", "D3.js"],
+      skills: ["d3"],
       links: []
     },
     {
-      id: "wine",
-      name: "White Wine Quality Prediction",
-      short: "Wine quality",
-      domains: ["ml", "data"],
-      when: "Mar to May 2025",
-      context: "DSE 501 Statistics for Data Analysts",
-      team: "Team of four",
-      summary: "Seven regression models, one dataset of 4,898 wines, one honest comparison.",
+      id: "citypulse",
+      name: "CityPulse Smart Transit",
+      short: "CityPulse",
+      domains: ["data"],
+      when: "",
+      context: "",
+      team: "",
+      summary: "A transit dashboard for structured transit data from an API.",
       did: [
-        "Ran a correlation analysis first: alcohol (+0.44) and density (-0.31) were the strongest correlates of quality.",
-        "Compared seven regression models on the same held-out 30% split instead of committing to one."
+        "Structured transit data in a relational database.",
+        "Built a dashboard to present transit data."
       ],
-      result: {
-        kind: "bars", unit: "", decimals: 2,
-        label: "R² on a single held-out 30% split. Random Forest also had the lowest RMSE (0.60).",
-        rows: [
-          { name: "Random Forest", value: 0.526 },
-          { name: "Gradient Boosting", value: 0.399 },
-          { name: "SVR", value: 0.372 },
-          { name: "Linear", value: 0.266 },
-          { name: "Ridge", value: 0.266 },
-          { name: "Decision Tree", value: 0.061 },
-          { name: "Lasso", value: 0.0 }
-        ]
-      },
-      skills: ["python", "sklearn", "pandas"],
+      story: "Transit information from an API needed a structured place to support a dashboard. The project organized the data and presented it visually.",
+      tools: ["PostgreSQL", "MTA API", "Streamlit"],
+      skills: ["postgresql", "streamlit"],
       links: []
     },
     {
@@ -306,126 +287,140 @@ window.PORTFOLIO = {
       name: "Smart Team Manager",
       short: "Team Manager",
       domains: ["sys"],
-      when: "Feb to Mar 2026",
-      context: "Personal project",
-      team: "Solo",
-      summary: "A shared team planner where everyone's edits sync live.",
+      when: "",
+      context: "",
+      team: "",
+      summary: "A shared team planner with a backend and a browser interface.",
       did: [
-        "Built a Go backend and a React + Vite front end connected over WebSockets, packaged with Docker.",
-        "Integrated Yjs for conflict-free syncing rather than writing a sync algorithm from scratch, and tested synchronization and collaboration behavior."
+        "Built a backend and browser interface for the shared planner.",
+        "Connected the application for shared editing and packaged it in a container."
       ],
-      skills: ["go", "react", "yjs", "docker"],
-      links: [{ label: "Code", url: "https://github.com/latikadekate123/Smart-Team-Manager" }]
+      story: "A shared planner needs a browser interface and a way to communicate changes. The project connected the interface to a backend and packaged the application.",
+      tools: ["Go", "React", "WebSockets", "Yjs", "Docker"],
+      skills: ["go", "javascript", "docker"],
+      links: []
     },
     {
-      id: "citypulse",
-      name: "CityPulse Smart Transit",
-      short: "CityPulse",
-      domains: ["data"],
-      when: "Jun to Jul 2025",
-      context: "Personal project",
-      team: "Solo",
-      summary: "Transit data modeled properly in a relational database, with a dashboard on top.",
+      id: "wine",
+      name: "White Wine Quality",
+      short: "Wine quality",
+      domains: ["ml", "data"],
+      when: "",
+      context: "",
+      team: "Team of four, shared contributions",
+      summary: "A comparison of seven models for predicting white-wine quality from 4,898 samples.",
       did: [
-        "Modeled transit data in a PostgreSQL schema instead of loose API records, with support for the live MTA API.",
-        "Built a Streamlit dashboard and checked it against queries on the transformed data."
+        "Compared seven regression models on 4,898 samples using one held-out 30% split.",
+        "Recorded Random Forest as the strongest model on that split, with an R² of 0.53."
       ],
-      skills: ["sql", "python", "streamlit"],
-      links: [{ label: "Code", url: "https://github.com/latikadekate123/City-Pulse-Smart-Transit-System-using-SQL" }]
+      story: "The team needed to compare regression approaches for wine-quality prediction. Four people shared the project work across seven models and one held-out split. Random Forest had an R² of 0.53 on that split.",
+      result: {
+        kind: "text",
+        big: "R² 0.53",
+        text: "Random Forest on one held-out 30% split."
+      },
+      skills: [],
+      links: []
     },
     {
-      id: "healthmon",
-      name: "System Health Monitor",
-      short: "Health Monitor",
-      domains: ["sys"],
-      when: "Jun to Jul 2025",
-      context: "Personal project",
-      team: "Solo",
-      summary: "A tiny Bash tool that checks on an Ubuntu machine.",
-      did: ["Wrote it with only native Linux utilities, so it runs anywhere with no installs."],
-      skills: ["bash"],
-      links: [{ label: "Code", url: "https://github.com/latikadekate123/System-Health-Monitor-on-Ubuntu" }]
+      id: "microplastic",
+      name: "Microplastic Scrollytelling",
+      short: "Microplastic story",
+      domains: ["viz"],
+      when: "",
+      context: "CSE 578 Data Visualization",
+      team: "Team of six",
+      summary: "A scroll-driven visual story about microplastics in the world's oceans.",
+      did: [
+        "Built the world map, stacked bar and donut views.",
+        "Linked the views with lasso selection, a way to select marks by drawing around them."
+      ],
+      story: "The six-person team presented ocean microplastic information as a visual story. Latika built the map and two chart views, then linked them so selections could be followed across views.",
+
+      skills: [],
+      links: []
     }
   ],
 
   experience: [
     {
       role: "Research Intern",
-      org: "DaRL Lab, School of Computing and Augmented Intelligence, ASU",
+      org: "DaRL Lab, School of Computing and Augmented Intelligence, Arizona State University",
       where: "Tempe, AZ",
       when: "May 2026 to Aug 2026",
+      summary: "Researched how action delays affect traffic-signal controllers trained in simulation.",
       points: [
-        "Co-authored Sim2Signal (3rd of 9 authors), accepted to the AAAI-27 main track.",
-        "Trained RL agents and ran and validated action-delay experiments on the ASU Sol cluster with SLURM (LibSignal, SUMO, CityFlow).",
-        "Synthesized RL literature on action-delay methods and traced benchmark code paths across agents, trainers and environments.",
-        "Documented experiment gaps and reproducibility notes for delayed-action planning."
-      ]
+        "Ran and validated action-delay experiments on ASU's Sol cluster, troubleshooting failed or inconsistent runs.",
+        "Compared results across settings, synthesized research on action-delay methods and traced benchmark code.",
+        "Documented experiment gaps and reproducibility notes."
+      ],
+      tools: ["SLURM", "LibSignal", "SUMO", "CityFlow"]
     },
     {
       role: "ML & DS Coordinator",
       org: "Google Developer Student Clubs, SIES GST",
       where: "Mumbai, India",
       when: "Jul 2022 to Apr 2024",
+      summary: "Co-led student learning programs and events in machine learning and data science.",
       points: [
-        "Co-led a 10-week machine learning and data science program for 100+ students.",
-        "Built workshop curriculum and mentored students through Python, data visualization, model development and debugging.",
+        "Co-led a 10-week machine-learning and data-science program for 100+ students.",
+        "Developed the workshop curriculum and mentored students through the program.",
         "Organized hackathons and coding events."
-      ]
+      ],
+      tools: []
     },
     {
       role: "SEO Intern",
       org: "Help For Coders",
       where: "Mumbai, India",
       when: "Dec 2021 to Apr 2023",
+      summary: "Analyzed website search and engagement data to guide page-level recommendations.",
       points: [
-        "Analyzed keyword, traffic, ranking and engagement data in Google Analytics, Search Console, Semrush and Excel.",
-        "Turned findings into page-level recommendations, some of which were implemented."
-      ]
+        "Analyzed keyword, traffic, ranking and engagement data across analytics and search records.",
+        "Compared records across tools to find inconsistencies and made page-level recommendations, some of which were implemented."
+      ],
+      tools: ["Google Analytics", "Google Search Console", "Semrush", "Excel"]
     },
     {
       role: "Machine Learning & Image Processing Intern",
-      org: "SIES Graduate School of Technology",
+      org: "S.I.E.S. Graduate School of Technology",
       where: "Mumbai, India",
       when: "27 Jun to 2 Jul 2022",
+      summary: "Completed a credit-card fraud detection project and image preprocessing work.",
       points: [
-        "Completed a credit card fraud detection project in Python with TensorFlow and scikit-learn.",
-        "Did the image preprocessing (cropping, augmentation, normalization) with OpenCV and debugged labeling errors."
-      ]
+        "Completed a credit-card fraud detection project.",
+        "Cropped, augmented and normalized images."
+      ],
+      tools: ["Python", "TensorFlow", "scikit-learn", "OpenCV"]
     }
   ],
 
   education: [
     {
       school: "Arizona State University",
-      degree: "M.S., Data Science, Analytics and Engineering (Electrical Engineering)",
-      detail: [
-        "January 2025 to December 2026.",
-        "GPA: 3.93 / 4.00."
-          ]
+      degree: "M.S. Data Science, Analytics and Engineering (Electrical Engineering)",
+      detail: "Expected Dec 2026. GPA 3.93 / 4.00. Courses: Data Visualization, Statistics for Data Analysts, Statistical Machine Learning, Data Processing at Scale, Artificial Neural Computation, Probability & Random Processes, Data Mining, Knowledge Representation and Reasoning, Machine Vision and Pattern Recognition, Data Science Capstone."
     },
     {
-      school: "SIES Graduate School of Technology, Mumbai",
-      degree: "B.E., Electronics & Telecommunication Engineering",
-      detail: [
-        "August 2020 to May 2024.",
-        "GPA 3.71 / 4.00."
-        ]
+      school: "S.I.E.S. Graduate School of Technology (University of Mumbai)",
+      degree: "B.E. Electronics & Telecommunication Engineering",
+      detail: "Aug 2020 to Jun 2024. GPA 3.71 / 4.00."
     }
   ],
 
   recognition: [
     {
       title: "NASA Space Apps Challenge 2025",
-      text: "Team Nebulizers won the Phoenix, AZ event with AstraNode and advanced to the Global Judging Round.",
+      text: "Team Nebulizers, a five-person team, won in Phoenix, AZ and advanced to the Global Judging Round.",
       project: "astranode"
     },
     {
       title: "Registered Design, India (No. 415110-001)",
-      text: "A 6-layer, dual-band microstrip antenna design for Wi-Fi, registered in 2024. Co-registrant on a team of five."
+      text: "A jointly developed 6-layer, dual-band microstrip antenna design for Wi-Fi, registered in 2024. Team of five."
     },
     {
       title: "Google Cloud Career Practitioners Certificate",
-      text: "Cloud Engineering and Data Science / ML tracks, January 2023."
+      text: "Cloud Engineering and Data Science / ML tracks, Jan 2023."
     }
   ]
 };
